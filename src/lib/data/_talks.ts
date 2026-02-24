@@ -2,15 +2,44 @@ import type { Talk } from '../../global';
 
 export const talks: Talk[] = [
 	{
+		title: 'One Repo to Rule Them All: SvelteKit + Remote Type Safety',
+		description: `In this talk we primarily explore SvelteKit remote functions and patterns on how to use them. We try to push the limits of what is possible, while maintaining type safety.`,
+		date: '2026-02-24',
+		slug: '/talks/2026-02-svienna',
+		assets: [
+			// {
+			// 	name: 'Video',
+			// 	url: 'https://youtu.be/Q6FbSxRexNg',
+			// },
+			// {
+			// 	name: 'Slides',
+			// 	url: 'https://2026-02-svienna.pages.dev/slides',
+			// },
+			{
+				name: 'Svelte',
+				url: 'https://svelte.dev/',
+			},
+			{
+				name: 'Github repo',
+				url: 'https://github.com/dreitzner/2026-02-svienna',
+			},
+			{
+				name: 'Svienna',
+				url: 'https://svelte.at/',
+			},
+		],
+		type: 'talk',
+	},
+	{
 		title: 'Async ⏳ Svelte',
 		description: `In this talk we take a look at the new Async Svelte feature and some possible use cases. All squares, circles, semicircles and other shapes must find their home.`,
 		date: '2025-09-16',
 		slug: '/talks/2025-09-svienna',
 		assets: [
-			// {
-			// 	name: 'Video',
-			// 	url: 'https://youtu.be/pDx1a078in8',
-			// },
+			{
+				name: 'Video',
+				url: 'https://youtu.be/Q6FbSxRexNg',
+			},
 			{
 				name: 'Slides',
 				url: 'https://2025-09-svienna.pages.dev/slides',
